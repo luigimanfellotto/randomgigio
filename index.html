@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generatore di Numeri Casuali Animato</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generatore di Numeri Casuali</h1>
+        <p class="sottotitolo">Solo numeri naturali.</p>
+
+        <div class="input-group">
+            <label for="minValore">Valore Minimo (incluso):</label>
+            <input type="number" id="minValore" value="1" min="1">
+        </div>
+
+        <div class="input-group">
+            <label for="maxValore">Valore Massimo (incluso):</label>
+            <input type="number" id="maxValore" value="23" min="1">
+        </div>
+        
+        <button id="generaBtn">Genera Numero</button>
+
+        <div class="controlli-extra">
+            <button id="resetBtn" title="Resetta tutti i campi">Reset</button>
+            <button id="toggleEsclusioniBtn" title="Mostra/Nascondi Opzioni Esclusione">⚙️</button>
+        </div>
+
+        <div id="esclusioniContainer" class="input-group hidden">
+            <label for="esclusioni">Numeri da Escludere (separati da virgola, es: 16, 20):</label>
+            <input type="text" id="esclusioni" placeholder="Es. 16, 20">
+        </div>
+
+        <div class="risultato">
+            <p>Numero Casuale Generato:</p>
+            <p id="numeroCasuale">--</p>
+        </div>
+        
+        <p id="messaggioErrore" class="errore"></p>
+
+        <audio id="bingSound" src="bing.mp3" preload="auto"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
